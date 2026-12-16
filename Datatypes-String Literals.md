@@ -9,7 +9,18 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
+## a = "Hello"
+## b = 'Python'
+
+## print(a)
+## print(b)
+## print(a + " " + b)
 
 ## Output
+<img width="992" height="285" alt="image" src="https://github.com/user-attachments/assets/241aba11-4988-4a02-8e62-0e6538581563" />
+
 
 ## Result
+
+
+Thus, the Python program to read a string from the user and display the entered string was successfully executed.
